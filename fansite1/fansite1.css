@@ -1,0 +1,282 @@
+
+/* GENERAL SETTINGS */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: white;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #1c1c1c;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #e62429;
+    font-size: 24px;
+    margin: 0;
+}
+
+
+/* NAVIGATION */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e62429;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #1c1c1c;
+    padding: 25px 40px;
+    text-align: center;
+}
+
+footer nav {
+    margin-bottom: 20px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 450px;
+    background: linear-gradient(120deg, #111111, #3a1012);
+    display: flex;
+    align-items: center;
+    padding: 40px 60px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-subtitle {
+    color: #e62429;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h2 {
+    font-size: 52px;
+    margin: 15px 0;
+}
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #e62429;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.hero-button:hover {
+    background-color: #b71c1c;
+}
+
+
+/* CHARACTERS SECTION */
+
+#characters {
+    padding: 60px;
+}
+
+#characters h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #bbbbbb;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.character-container {
+    display: flex;
+    gap: 25px;
+}
+
+.character-card {
+    background-color: #1c1c1c;
+    border: 1px solid #333333;
+    padding: 25px;
+    flex: 1;
+    border-radius: 8px;
+}
+
+.character-card h3 {
+    color: #e62429;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.character-card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+
+/* MOVIES SECTION */
+
+#movies {
+    padding: 60px;
+    background-color: #181818;
+}
+
+#movies h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* MOVIE GRID */
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.movie-card {
+    background-color: #222222;
+    border: 1px solid #333333;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.movie-card h3 {
+    color: #e62429;
+    font-size: 22px;
+}
+
+.movie-card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.movie-card .movie-category {
+    color: #e62429;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* COMICS SECTION */
+
+#comics {
+    padding: 60px;
+}
+
+#comics h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* COMIC GRID */
+
+.comic-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.comic-card {
+    background-color: #1c1c1c;
+    border-left: 4px solid #e62429;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+.comic-card h3 {
+    color: #e62429;
+    font-size: 22px;
+}
+
+.comic-card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.comic-card span {
+    display: block;
+    color: #999999;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+
+/* TEAMS SECTION */
+
+#teams {
+    padding: 60px;
+    background-color: #181818;
+}
+
+#teams h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* TEAM GRID */
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.team-card {
+    background-color: #222222;
+    border: 1px solid #333333;
+    padding: 25px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card h3 {
+    color: #e62429;
+    font-size: 22px;
+}
+
+.team-card p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.team-card span {
+    display: block;
+    color: #999999;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
