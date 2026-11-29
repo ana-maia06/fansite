@@ -1,0 +1,100 @@
+html {
+    scroll-behavior: smooth;
+    background-color:#0D0D0D;
+}
+.div{
+    background-color: #0D0D0D;
+    color: #0D0D0D;
+}
+.btnplus{
+  background-color: #1a1a1a38;
+  color: #8f0505;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 50px;
+  cursor: pointer;
+  
+}
+.spe{
+    color: #8f0505;
+    font-size: 34 px;
+}
+body
+{
+    background-color: #0D0D0D;
+    color: #E5E5E5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+.T1 div
+{
+    background-color: #1a1a1a38;
+    color: #FFFFFF;
+
+    padding: 15px 30px;
+    margin: 9px;
+    border-bottom: 3px;
+    align-items: right;
+    display: flex;
+    justify-content: space-between;
+
+    
+}
+
+.btn2 
+{
+    background-color:#CE1141 ;
+    color: #000000;
+    cursor: pointer ;
+    border-radius: 80%;
+    color: inherit;
+    text-decoration: none;
+
+
+}
+.btn2 a
+{
+    color: inherit;
+    text-decoration: none;
+}
+
+h2 
+{
+    color: #CE1141;
+    font-size: 40px;
+
+}
+
+.blocphoto {
+  display: flex;
+   justify-content: center;
+
+}
+.MJ{
+   display: flex;
+   justify-content: center; 
+}
+
+
+
+/*padding correspond a l'espace entre le mot et le border   font size est la taille du font, border radius correspond a la bordure exterieur */
+footer{
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #0D0D0D;
+    
+    grid-column-start: auto;
+}
+.liens_footer a
+{
+    color: inherit;
+    text-decoration: none;
+    
+}
+#yt{
+    display: grid
+}

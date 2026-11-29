@@ -1,0 +1,91 @@
+/* Styles généraux de la page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* En-tête */
+#haut-de-page {
+    background-color: #1e1e1e;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #e62429;
+    margin: 0;
+    font-size: 24px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #e62429;
+}
+
+/* Section de bienvenue */
+#bienvenue {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.texte-intro {
+    color: #bbbbbb;
+    font-size: 18px;
+}
+
+/* Cartes de navigation */
+.conteneur-cartes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.carte {
+    background-color: #1e1e1e;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 25px;
+    width: 300px;
+}
+
+.carte h3 {
+    color: #e62429;
+    margin-top: 0;
+}
+
+.bouton {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #e62429;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.bouton:hover {
+    background-color: #b71c1c;
+}
+
+/* Pied de page */
+footer {
+    background-color: #1e1e1e;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+footer a {
+    color: #bbbbbb;
+    font-size: 14px;
+}

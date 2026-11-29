@@ -1,0 +1,89 @@
+/* Style général de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0D0D0D;
+    color: #333;
+    padding: 40px 20px;
+    margin: 0;
+}
+h1 {
+    text-align: center;
+    color: #111;
+    margin-bottom: 45px;
+    font-size: 45px;
+}
+
+.spe{
+    text-align: left;
+    color: #8f0505 ;
+
+}
+.btnplus{
+  background-color: #1a1a1a38;
+  color: #8f0505;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 50px;
+  cursor: pointer;
+  
+}
+
+/* Conteneur principal : la bordure gauche dessine la ligne verticale */
+.frise {
+    max-width: 600px;
+    margin: auto; /* Centre la frise sur la page */
+    border-left: 8px solid #ce1141;
+    padding-left: 25px;
+}
+
+/* Carte d'événement */
+.etape {
+    background-color: #020a0a4d;
+    padding: 18px 22px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    position: relative; /* Référence pour positionner le point rouge */
+}
+
+/* Léger effet de soulèvement au survol de la souris */
+.etape:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(206, 17, 65, 0.15);
+}
+
+/* Le point rouge circulaire placé sur la ligne verticale */
+.etape::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background-color: #ce1141;
+    border: 3px solid #ffffff;
+    border-radius: 50%; /* Transforme le carré en cercle */
+    position: absolute;
+    left: -38px; /* Aligne le point exactement sur la bordure gauche */
+    top: 100px;
+}
+
+/* Badge noir pour l'année */
+.annee {
+    display: inline-block;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+/* Titre de l'étape */
+.etape h3 {
+    color: #ce1141;
+    font-size: 19px;
+}
+
+/* Description */
+.etape p {
+    color: #4a4a4a;
+    font-size: 15px;
+}
