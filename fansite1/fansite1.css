@@ -568,6 +568,91 @@ footer nav {
 }
 
 
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 40px 60px;
+    background-color: #111111;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+/* Slideshow container */
+.hero-slideshow {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+/* Individual images */
+.hero-image {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: imageFade 20s infinite;
+}
+
+/* Marvel images */
+.image-one {
+    background-image: url("images/marvel1.jpg");
+}
+
+.image-two {
+    background-image: url("images/marvel2.jpg");
+    animation-delay: 5s;
+}
+
+.image-three {
+    background-image: url("images/marvel3.jpg");
+    animation-delay: 10s;
+}
+
+.image-four {
+    background-image: url("images/marvel4.jpg");
+    animation-delay: 15s;
+}
+
+/* Dark gradient overlay */
+.hero-slideshow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        #111111 0%,
+        rgba(17, 17, 17, 0.95) 25%,
+        rgba(17, 17, 17, 0.65) 50%,
+        rgba(17, 17, 17, 0.15) 100%
+    );
+}
+
+/* Image transition animation */
+@keyframes imageFade {
+    0%, 100% {
+        opacity: 0;
+    }
+
+    10%, 25% {
+        opacity: 1;
+    }
+
+    35%, 90% {
+        opacity: 0;
+    }
+}
+
+
 
 
 
